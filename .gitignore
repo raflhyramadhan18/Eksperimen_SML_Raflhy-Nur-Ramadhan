@@ -1,0 +1,11 @@
+# Mengabaikan environment
+venv/
+env/
+
+# Mengabaikan log MLflow
+mlruns/
+
+# Mengabaikan file cache Python dan Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

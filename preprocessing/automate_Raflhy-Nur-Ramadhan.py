@@ -47,13 +47,13 @@ def save_data(df, output_path):
 if __name__ == "__main__":
     # Menentukan path yang menyesuaikan dengan GitHub Actions
     RAW_PATH = "telco_raw/WA_Fn-UseC_-Telco-Customer-Churn.csv"
-    PROCESSED_PATH = "preprocessing/telco_preprocessing/telco_cleaned.csv"
+    PROCESSED_PATH = "preprocessing/telco_preprocessing/telco_preprocessed.csv"
     
     # Memastikan eksekusi berjalan tanpa error jika direktori tidak ada saat testing lokal
     if not os.path.exists(RAW_PATH):
         # Fallback jika dijalankan dari dalam folder preprocessing
         RAW_PATH = "../telco_raw/WA_Fn-UseC_-Telco-Customer-Churn.csv"
-        PROCESSED_PATH = "telco_preprocessing/telco_cleaned.csv"
+        PROCESSED_PATH = "telco_preprocessing/telco_preprocessed.csv"
     
     mlflow.set_experiment("Telco_Preprocessing_Experiment")
     
